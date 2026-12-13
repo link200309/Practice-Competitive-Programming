@@ -40,8 +40,7 @@ void solve(){
         }
     }
     // DBG_ARR(p);
-    vector<int> res;
-    res.push_back(n);
+    vector<int> res; res.push_back(n);
     for(int i = n; i != 1;){
         res.push_back(p[i]);
         i = p[i];
